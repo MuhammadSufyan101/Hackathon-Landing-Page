@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hackhaton</title>
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+     <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Pacifico&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+     <!-- Header/Navbar -->
+     
+     <!-- At Desktop -->
+     <nav class="navbar navbar-expand-lg d-lg-block d-none text-center px-5">
+        <div class="container-fluid d-flex">
+             <ul class="navbar-nav gap-5 d-flex flex-row">
+                  <li class="nav-item">
+                       <a class="nav-link active" aria-current="page" href="#">Home</a>
+                  </li>
+                  <li class="nav-item">
+                       <a class="nav-link" href="#">About</a>
+                  </li>
+                  <li class="nav-item">
+                       <a class="nav-link" href="#">Services</a>
+                  </li>
+                  </li>
+             </ul>
+             <a href="#" class="navbar-brand fw-bold h1 mx-auto">Solus</a>
+             <ul class="navbar-nav gap-5 d-flex flex-row">
+                  <li class="nav-item">
+                       <a class="nav-link active" aria-current="page" href="#">Therapists</a>
+                  </li>
+                  <li class="nav-item">
+                       <a class="nav-link" href="#">Resources</a>
+                  </li>
+                  <li class="nav-item">
+                       <a class="nav-link" href="#">Contact</a>
+                  </li>
+                  </li>
+             </ul>
+        </div>
+
+   </nav>
+
+   <!-- At Mobile -->
+   <nav class="navbar navbar-expand-lg d-lg-none d-block">
+        <div class="container-fluid">
+             <a href="#" class="navbar-brand fw-bold h1">Solus</a>
+             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                  aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon"></span>
+             </button>
+             <div class="collapse navbar-collapse" id="navbarNav">
+                  <ul class="navbar-nav text-center">
+                       <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Home</a>
+                       </li>
+                       <li class="nav-item">
+                            <a class="nav-link" href="#">About</a>
+                       </li>
+                       <li class="nav-item">
+                            <a class="nav-link" href="#">Services</a>
+                       </li>
+                       <li class="nav-item">
+                            <a class="nav-link" href="#">Therapists</a>
+                       </li>
+                       <li class="nav-item">
+                            <a class="nav-link" href="#">Resources</a>
+                       </li>
+                       <li class="nav-item">
+                            <a class="nav-link" href="#">Contact</a>
+                       </li>
+                  </ul>
+             </div>
+        </div>
+   </nav>
+
+   <!-- First Hero Section --> <br> 
+    <img class="hero-img" src="/Hero.png" alt="hero image" width="100%">
+   
+   <!-- Second Hero Section -->
+   <section class="hero-section mx-md-5 text-left gap-5 mx-0 d-block d-md-flex justify-content-between align-items-center mt-5 second-hero-section">
+        <div class="text-md-start text-center">
+             <p class="text-uppercase  mx-auto  mx-md-0 fw-medium">How it works</p>
+             <h1 class="w-50 fw-bold mx-md-0 mx-auto">We Help You Prioritize Your Mental Health</h1>
+             <p class="mt-4 fw-medium  mx-md-0 mx-auto">Browse the therapists, book a session, and start your healing journey with trusted professionals</p>
+             <button class="p-md-3 p-3 rounded-5 mx-auto mt-lg-3 mt-md-2 mt-1 text-white border-0 text-capitalize">Find a therapist</button>
+        </div>
+        <div class="px-5 pt-5 text-center mt-4">
+             <img src="./Illustration_3.png" alt="" class="img-fluid">
+        </div>
+   </section>
+
+   <!-- Third Hero Section -->
+   <section class="hero-section text-center mx-md-5 text-left mx-0 third-hero-section">
+
+        <p class="text-uppercase fw-medium">services</p>
+        <h1 class="fw-bold mx-0 mx-md-auto">Your Path to Well-being</h1>
+        <p class="fw-medium mx-auto mt-4">Discover expert guidance for a healthier mind and balanced life.</p>
+        <div class="container-fluid cards d-lg-flex d-block justify-content-between mt-md-0 mt-4 gap-5">
+             <div class="card-1 p-md-5 p-2 rounded-5 d-flex justify-content-between align-items-center">
+                  <div class="content w-50 text-start">
+                       <h1>Mindfulness & Meditation</h1>
+                       <p class="fw-medium mt-4">Guided meditation sessions and stress management techniques.</p>
+                       <button class="px-md-5 px-sm-5 px-4 py-md-3 py-2 mt-3 fw-medium rounded-5">Learn More</button>
+                  </div>
+                  <div class="image w-50">
+                       <img src="./Illustration_10.png" alt="" class="img-fluid">
+                  </div>
+             </div>
+             <div class="card-2 p-md-5 p-2 rounded-5 text-start">
+                       <h1 class="w-50 text-start">One-on-One Therapy</h1>
+                       <p class="fw-medium mt-4 text-start">Virtual and in-person therapy sessions with licensed professionals</p>
+                       <button class="px-md-5 px-sm-5 px-4 py-md-3 py-2 mt-3 bg-transparent fw-medium rounded-5">Learn More</button>
+             </div>
+        </div>
+   </section>
+   <!-- Fourth Section -->
+   <section class="hero-section text-start mx-md-5 text-left mx-0 bg-white p-5 mt-5 rounded-5 fourth-hero-section">
+       <div class="d-flex justify-content-between align-items-center flex-column flex-md-row">
+        <div class="card-content">
+        <h1 class="fw-bold mx-0 mx-md-auto">Wellness Coaching</h1>
+        <p class="fw-medium mt-4">Personalized guidance to help you build healthier habits, manage stress, and achieve balance in all areas of your life.</p>
+        <p class="fw-medium mt-4"> Our wellness coaches support you in creating sustainable routines for mental, emotional, and physical well-being.</p>
+            <button class="border-0 px-md-5 px-4 py-3 text-white rounded-5 mt-4">Learn More</button>
+        </div>
+        <div class="card-image">
+            <img src="./illustration_6.png" alt="" class="img-fluid">
+        </div>
+       </div>
+</section>
+<!-- Logos Section -->
+<section class="hero-section sixth-hero-section text-start mx-md-5 text-left mx-0 bg-white p-5 mt-5 rounded-5">
+    <div class="container-fluid">
+        <div class="row gap-lg-0 gap-4">
+            <p class="h4 d-inline col-lg-2 col-12 text-center">Our Partners</p>
+            <div class="col-lg-2 col-12 text-center">
+                <img src="./Company logo (5).png" alt="" class="img-fluid">
+            </div>
+            <div class="col-lg-2 col-12 text-center">
+            
+            <img src="./Vector (1).png" alt="" class="img-fluid">
+            </div>
+            <div class="col-lg-2 col-12 text-center">
+
+            <img src="./Company logo (6).png" alt="" class="img-fluid">
+            </div>
+            <div class="col-lg-2 col-12 text-center">
+
+            <img src="./Company logo (7).png" alt="" class="img-fluid">
+            </div>
+            <div class="col-lg-2 col-12 text-center">
+
+            <img src="./Vector (2).png" alt="" class="img-fluid">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =====================Resource Section =============================== -->
+ <!-- Resources Section -->
+<section class="hero-section seventh-hero-section mx-md-5 mx-0 mt-5 text-center">
+    <p class="text-uppercase fw-medium">Explore & Learn</p>
+    <h1 class="fw-bold mx-auto">Resources for <br> Your Well-being</h1>
+    <p class="fw-medium mx-auto mt-3">
+        Explore expert insights, self-care guides, <br>
+        and tools to support your mental health.
+    </p>
+
+    <div class="container-fluid resource-card d-lg-flex d-block justify-content-between gap-4 mt-5">
+        <!-- Card 1 -->
+        <div class="resource-card-1 bg-white rounded-5 p-4 text-center">
+            <h4 class="fw-bold">Articles & Guides</h4>
+            <p class="fw-medium mt-3">
+                Practical tips on stress <br> management, mindfulness,
+                and <br> emotional resilience.
+            </p> <br> 
+            <button class="border-0 px-4 py-2 rounded-5 text-white mt-3">Explore</button>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="resource-card-2 bg-white rounded-5 p-4 text-center">
+            <h4 class="fw-bold">Meditation & Relaxation</h4>
+            <p class="fw-medium mt-3">
+                Audio sessions for guided <br> meditation and deep breathing <br> exercises.
+            </p> <br>
+            <button class="border-0 px-4 py-2 rounded-5 text-white mt-3">Explore</button>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="resource-card-3 bg-white rounded-5 p-4 text-center">
+            <h4 class="fw-bold">Webinars & Workshops</h4>
+            <p class="fw-medium mt-3">
+                Live and recorded sessions with <br> mental health professionals.
+            </p> <br> <br>
+            <button class="border-0 px-4 py-2 rounded-5 text-white mt-3">Explore</button>
+        </div>
+    </div>
+</section>
+
+
+<!-- Community Section -->
+<section class="hero-section community-section mx-md-5 mx-0 mt-5 bg-white rounded-5 p-5">
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-4">
+        <div class="community-content">
+            <p class="text-uppercase fw-medium">Community</p>
+            <h1 class="fw-bold">You're Not Alone <br> on This Journey</h1>
+            <p class="fw-medium mt-3">
+                Connect with others, share experiences, and find encouragement
+                in a safe, supportive space.
+            </p>
+            <button class="border-0 px-4 py-3 rounded-5 text-white mt-3">
+                Join The Community
+            </button>
+        </div>
+
+        <div class="community-image text-center">
+            <img src="./Illustration_11.png" alt="Community Illustration" class="img-fluid">
+        </div>
+    </div>
+</section>
+
+
+
+<!-- FAQ Section -->
+<section class="hero-section faq-section mx-md-5 mx-0 mt-5 rounded-5 p-5">
+  <div class="row align-items-center">
+
+    <!-- Left Content -->
+    <div class="col-lg-6 mb-4 mb-lg-0">
+      <p class="text-uppercase fw-medium small">Need Help?</p>
+      <h1 class="fw-bold mb-3">Frequently Asked Questions</h1>
+      <p class="fw-medium mb-4">
+        Find answers to common questions about our services, therapy,
+        and mental well-being.
+      </p>
+
+      <div class="faq-illustration text-center text-lg-start">
+        <img src="./Illustration.png" alt="FAQ Illustration" class="img-fluid">
+      </div>
+    </div>
+
+    <!-- Right Accordion -->
+    <div class="col-lg-6">
+      <div class="accordion faq-accordion" id="faqAccordion">
+
+        <!-- Item 1 -->
+        <div class="accordion-item mb-3">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq1">
+              How do I book a therapy session?
+            </button>
+          </h2>
+          <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              You can browse therapists, select a suitable time, and book your session online easily.
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="accordion-item mb-3">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq2">
+              Are online sessions available?
+            </button>
+          </h2>
+          <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Yes, we offer secure online therapy sessions with licensed professionals.
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="accordion-item mb-3">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq3">
+              What's the difference between therapy and coaching?
+            </button>
+          </h2>
+          <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Therapy focuses on mental health treatment, while coaching helps with personal growth and goals.
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="accordion-item mb-3">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq4">
+              Do I need a subscription to access services?
+            </button>
+          </h2>
+          <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              No subscription is required. You can pay per session.
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="accordion-item mb-3">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq5">
+              Can I switch therapists if I don’t feel the right connection?
+            </button>
+          </h2>
+          <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Absolutely. You can switch therapists anytime to find the right fit.
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 6 -->
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq6">
+              Is my information and session history kept confidential?
+            </button>
+          </h2>
+          <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Yes, all sessions and personal data are kept fully confidential.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- Contact Section -->
+<section class="hero-section contact-section mx-md-5 mx-0 mt-5 text-center">
+  <p class="text-uppercase fw-medium small">Get in Touch</p>
+  <h1 class="fw-bold">We’re Here to <br> Support You</h1>
+  <p class="fw-medium mt-3">
+    Whether you have questions, need help getting <br>
+    started, or want to learn more — reach out anytime.
+  </p>
+
+  <div class="contact-card bg-white rounded-5 p-5 mt-5 d-flex flex-column flex-lg-row justify-content-between gap-5">
+
+    <!-- Left Info -->
+    <div class="contact-info text-start">
+      <h5 class="fw-bold mb-4">Contact Details:</h5>
+      <p><strong>Email:</strong> support@solus.com</p>
+      <p><strong>Phone:</strong> +1 (123) 456-7890</p>
+      <p><strong>Address:</strong> 123 Wellness Way, Calm City, CA 90210</p>
+
+      <div class="social-icons mt-4 d-flex gap-3">
+       <i class="fa-brands fa-linkedin"></i>
+      <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-instagram"></i>
+      <i class="fa-brands fa-whatsapp"></i>
+      </div>
+
+      <p class="small mt-4">We typically respond within 12 hours.</p>
+    </div>
+
+    <!-- Right Form -->
+    <div class="contact-form rounded-5 p-4">
+      <h5 class="fw-bold mb-4">Send Us a Message</h5>
+      <input type="email" class="form-control mb-3" placeholder="Email">
+      <textarea class="form-control mb-4" rows="4" placeholder="Message"></textarea>
+      <button class="border-0 px-5 py-3 rounded-5 text-white w-100">
+        Send Message
+      </button>
+    </div>
+
+  </div>
+</section>
+
+<!-- Footer Section -->
+<!-- Footer Section -->
+<section class="hero-section footer-section mx-md-5 mx-0 mt-5 d-flex flex-column flex-lg-row gap-4">
+
+  <!-- Left Footer Card -->
+  <div class="footer-links bg-white rounded-5 p-5 w-100">
+    <h4 class="fw-bold mb-4">Solus</h4>
+
+    <div class="row">
+      <div class="col-4">
+        <p>About</p>
+        <p>Services</p>
+        <p>Therapists</p>
+        <p>Resources</p>
+        <p>Contact</p>
+      </div>
+
+      <div class="col-4">
+        <p>Instagram</p>
+        <p>Facebook</p>
+        <p>YouTube</p>
+        <p>LinkedIn</p>
+      </div>
+
+      <div class="col-4">
+        <p>Terms of Use</p>
+        <p>Privacy Policy</p>
+      </div>
+    </div>
+
+    <p class="small mt-4">© 2035 Solus. All Rights Reserved.</p>
+  </div>
+
+  <!-- Right CTA Card -->
+<div class="footer-cta rounded-5 p-5 text-white position-relative w-100 overflow-hidden">
+
+  <!-- Decorative Flower -->
+  <img src="./illustration_7.png" class="footer-flower" alt="">
+
+  <h2 class="fw-bold text-white">
+    Find Support, <br>
+    Guidance, <br>
+    and Balance.
+  </h2>
+
+  <button class="bg-white border-0 px-5 py-3 rounded-5 fw-medium mt-4">
+    Find Support Now
+  </button>
+</div>
+
+
+</section>

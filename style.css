@@ -1,0 +1,266 @@
+*{
+    font-family: "Bricolage Grotesque", sans-serif;
+    color: #00373E !important;
+}
+/* CSS Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: var(--primary-color);
+  }
+  html,
+  body {
+    width: 100%;
+  }
+  body{
+    background-color: #f7f6f4;
+  }
+  :root {
+    --primary-color: #00373e;
+  }
+  nav {
+    position: sticky !important;
+    top: 0 !important;
+    background-color: white;
+    z-index: 1000;
+  }
+  nav * {
+    color: var(--primary-color) !important;
+  }
+  .navbar-brand {
+    font-size: 2rem !important;
+  }
+  .second-hero-section h1 {
+    font-size: 3rem;
+  }
+  .second-hero-section p:nth-child(1) {
+    font-size: 13px;
+  }
+  .second-hero-section p:nth-child(3) {
+    font-size: 18px;
+    width: 50%;
+    text-align: justify;
+  }
+  .second-hero-section button {
+    background-color: var(--primary-color);
+    width: 35% !important;
+  }
+  .second-hero-section div:nth-child(2) {
+    background-color: var(--primary-color);
+    border-radius: 40px;
+  }
+  .third-hero-section {
+    margin-top: 7%;
+  }
+  .third-hero-section p:nth-child(1) {
+    font-size: 13px;
+  }
+  .third-hero-section p:nth-child(3) {
+    width: 25%;
+  }
+  .third-hero-section h1 {
+    font-size: 2rem;
+  }
+  .third-hero-section > h1 {
+    width: 25%;
+    font-size: 3rem;
+  }
+  .card-1 {
+    background-color: #f9e6d0;
+    width: 50% !important;
+    height: 40vh;
+    
+  }
+  .card-2 {
+    width: 50% !important;
+    height: 40vh;
+  }
+  .card-1 button {
+    background: transparent;
+    border: 1px solid var(--primary-color);
+  }
+  .card-2 p {
+    font-size: 18px;
+    width: 60%;
+  }
+  .card-2 button {
+    background: transparent;
+    border: 1px solid var(--primary-color);
+  }
+  .card-2 {
+    background-color: white;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+  }
+  .cards > div {
+    width: 48%;
+  }
+  .fourth-hero-section {
+    margin-top: 7%;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+  }
+  .fourth-hero-section p:nth-child(2){
+    width: 70%;
+    font-size: 20px;
+  }
+  .fourth-hero-section button{
+    background-color: #00373E;
+  }
+  .fourth-hero-section p:nth-child(3){
+    width: 70%;
+    font-size: 20px;
+  }
+/* ==========================resources section =================================== */
+
+/* Seventh Section */
+.seventh-hero-section h1 {
+    font-size: 3rem;
+}
+.seventh-hero-section p {
+    max-width: 520px;
+}
+.resource-card > div {
+    width: 32%;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+}
+.resource-card-1 button {
+    background: #EFC01D;
+}
+.resource-card-2 button {
+    background: #4CCBBB;
+}
+.resource-card-3 button {
+    background: #F39CAC;
+}
+
+/* Community Section */
+.community-section {
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+}
+.community-content {
+    width: 45%;
+}
+.community-content h1 {
+    font-size: 3rem;
+}
+.community-content button {
+    background-color: #00373E;
+}
+.community-image {
+    width: 45%;
+}
+
+
+
+
+/* FAQ Section */
+
+.faq-section {
+  background-color: #fdfbf7;
+}
+
+.faq-section h1 {
+  font-size: 3rem;
+}
+
+.faq-accordion .accordion-item {
+  border: none;
+  border-radius: 30px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.faq-accordion .accordion-button {
+  border-radius: 30px;
+  font-weight: 600;
+  background-color: white;
+  color: var(--primary-color);
+  padding: 1.2rem 1.5rem;
+}
+
+.faq-accordion .accordion-button::after {
+  background-image: none;
+  content: "+";
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--primary-color);
+}
+
+.faq-accordion .accordion-button:not(.collapsed)::after {
+  content: "−";
+}
+
+.faq-accordion .accordion-button:not(.collapsed) {
+  background-color: white;
+  box-shadow: none;
+}
+
+.faq-accordion .accordion-body {
+  font-size: 16px;
+  color: #00373E;
+}
+
+/* Contact Section */
+.contact-section h1 {
+  font-size: 3rem;
+}
+
+.contact-card {
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.08);
+}
+
+.contact-form {
+  background-color: #fdf6ec;
+}
+
+.contact-form button {
+  background-color: var(--primary-color);
+}
+
+.social-icons i {
+  font-size: 20px;
+  cursor: pointer;
+}
+
+
+/* Footer Section */
+.footer-section {
+  margin-bottom: 4rem;
+}
+
+.footer-links p {
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+/* Green CTA */
+.footer-cta {
+  background-color: #00373E;
+  min-height: 320px;
+}
+
+.footer-cta button {
+  color: #00373E;
+}
+
+/* Single Decorative Flower */
+.footer-flower {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  width: 160px;
+  pointer-events: none;
+}
+
+
+
+/* Responsive */
+/* @media (max-width: 991px) {
+    .resource-card > div {
+        width: 100%;
+    }
+    .community-content,
+    .community-image {
+        width: 100%;
+        text-align: center;
+    }
+} */
