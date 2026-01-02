@@ -15,7 +15,10 @@
      <!-- Header/Navbar -->
      
      <!-- At Desktop -->
-     <nav class="navbar navbar-expand-lg d-lg-block d-none text-center px-5">
+
+<!-- 
+
+      <nav class="navbar navbar-expand-lg d-lg-block d-none text-center px-5">
         <div class="container-fluid d-flex">
              <ul class="navbar-nav gap-5 d-flex flex-row">
                   <li class="nav-item">
@@ -44,40 +47,57 @@
              </ul>
         </div>
 
-   </nav>
+   </nav>  -->
 
-   <!-- At Mobile -->
-   <nav class="navbar navbar-expand-lg d-lg-none d-block">
-        <div class="container-fluid">
-             <a href="#" class="navbar-brand fw-bold h1">Solus</a>
-             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                  aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                  <span class="navbar-toggler-icon"></span>
-             </button>
-             <div class="collapse navbar-collapse" id="navbarNav">
-                  <ul class="navbar-nav text-center">
-                       <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="#">Home</a>
-                       </li>
-                       <li class="nav-item">
-                            <a class="nav-link" href="#">About</a>
-                       </li>
-                       <li class="nav-item">
-                            <a class="nav-link" href="#">Services</a>
-                       </li>
-                       <li class="nav-item">
-                            <a class="nav-link" href="#">Therapists</a>
-                       </li>
-                       <li class="nav-item">
-                            <a class="nav-link" href="#">Resources</a>
-                       </li>
-                       <li class="nav-item">
-                            <a class="nav-link" href="#">Contact</a>
-                       </li>
-                  </ul>
-             </div>
-        </div>
-   </nav>
+
+<nav class="navbar sticky-top bg-white px-5 py-3">
+
+  <div class="container-fluid d-flex justify-content-between align-items-center">
+
+    <!-- Left Menu (Desktop Only) -->
+    <ul class="navbar-nav gap-5 d-flex flex-row d-none d-lg-flex">
+      <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Services</a></li>
+    </ul>
+
+    <!-- Brand -->
+    <a href="#" class="navbar-brand fw-bold h1 mx-auto">Solus</a>
+
+    <!-- Right Menu (Desktop Only) -->
+    <ul class="navbar-nav gap-5 d-flex flex-row d-none d-lg-flex">
+      <li class="nav-item"><a class="nav-link active" href="#">Therapists</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Resources</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+    </ul>
+
+    <!-- Mobile Hamburger (Checkbox Hack) -->
+    <div class="mobile-hamburger d-lg-none">
+      <input type="checkbox" id="hamburger-toggle" class="hamburger-checkbox">
+      <label for="hamburger-toggle" class="hamburger-label">
+        <i class="fas fa-bars fa-2x"></i>
+      </label>
+
+      <!-- Mobile Menu MUST come AFTER checkbox -->
+      <div class="mobile-menu">
+        <ul class="navbar-nav flex-column text-center">
+          <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Therapists</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Resources</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</nav>
+
+
+
+
+  
 
    <!-- First Hero Section --> <br> 
     <img class="hero-img" src="/Hero.png" alt="hero image" width="100%">
